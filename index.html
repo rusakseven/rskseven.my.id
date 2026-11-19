@@ -354,7 +354,7 @@
           </a>
           <a href="#arsip" data-nav="rom">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg>
-            ROM <span class="count">7</span>
+            ROM <span class="count">8</span>
           </a>
           <a href="#arsip" data-nav="eas">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
@@ -402,8 +402,8 @@
             <h1>ROM &amp; kernel. <em>Untuk Max Pro M1.</em></h1>
             <p class="lede">Semua build RSKSevenProject untuk ASUS Zenfone Max Pro M1 (X00TD) di satu tempat — ROM lengkap, kernel 4.4 dan 4.19, plus modul pendamping. Cari, saring, lalu unduh langsung.</p>
             <div class="hero-stats">
-              <div class="stat"><b>25</b><span>file unduhan</span></div>
-              <div class="stat"><b>7</b><span>ROM lengkap</span></div>
+              <div class="stat"><b>26</b><span>file unduhan</span></div>
+              <div class="stat"><b>8</b><span>ROM lengkap</span></div>
               <div class="stat"><b>17</b><span>varian kernel</span></div>
               <div class="stat"><b>1</b><span>modul KernelSU</span></div>
             </div>
@@ -414,22 +414,22 @@
 
           <div class="section-head">
             <h2>Rilis terbaru</h2>
-            <p>18 November 2026</p>
+            <p>19 November 2026</p>
           </div>
           <section class="latest" aria-label="Rilis terbaru">
             <div class="latest-top">
               <span class="latest-badge">Latest release</span>
-              <span class="latest-date">ROM · Nusantara A10 (EOL) · Android 10 · Unofficial</span>
+              <span class="latest-date">ROM · Nusantara A11 (Rawon) · Android 11 · Unofficial</span>
             </div>
-            <h3>Nusantara A10 (EOL)</h3>
-            <p class="desc">Nusantara OS Android 10 “EOL” (Unofficial) · Build #3, 17 Nov 2026, flash test lulus 18 Nov 2026 · Kernel bawaan 4.4.302-RSKSevenProject #38 Extreme (HMP NLV SUSFS), Spectrum default Performance, Gaming big max 2,457 GHz · GApps tidak termasuk (varian Vanilla — flash GApps terpisah) · Security patch tampil 2023-06-05.</p>
+            <h3>Nusantara A11 (Rawon)</h3>
+            <p class="desc">Nusantara OS Android 11 “Rawon” v3.4 (Unofficial) · Build #2, 19 Nov 2026, flash test lulus 19 Nov 2026 · Kernel bawaan 4.4.302-RSKSevenProject #38 Extreme (prebuilt), Spectrum default Performance, Gaming max CPU 2,4 GHz · GApps tidak termasuk (varian Vanilla — flash GApps terpisah) · Security patch 2022-10-05.</p>
             <div class="latest-files" id="latestFiles"></div>
-            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/Nusantara-A10-20261117-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
+            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/Nusantara-A11-20261119-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
           </section>
 
           <div class="section-head" id="arsip">
             <h2>Arsip build</h2>
-            <p>25 build — pilih untuk mengunduh langsung.</p>
+            <p>26 build — pilih untuk mengunduh langsung.</p>
           </div>
 
           <div class="toolbar" role="search">
@@ -535,6 +535,16 @@
       var NOMOUNT_NOTE = "EAS + schedutil · KernelSU-Next v3.4.0-legacy (33314) · SuSFS v2.3.0 · NoMount mengalihkan isi file di VFS tanpa mount — kernel ini menyediakan subsistemnya, install juga metamodule NoMount dari Releases repo NoMount agar aktif.";
 
       var ITEMS = [
+        {
+          name: "Nusantara A11 (Rawon) (Vanilla)", cat: "rom",
+          android: ["11"], androidLabel: "Android 11", variants: ["Vanilla"],
+          date: "2026-11-19", dateLabel: "19 Nov 2026", clock: 2.4, size: "~800 MB",
+          tagline: "ROM Android 11 \u00b7 Baru \u00b7 Vanilla",
+          desc: "Nusantara OS Android 11 (Rawon) v3.4 (Unofficial). Build #2, 19 November 2026 \u2014 flash test lulus 19 November 2026. Kernel bawaan: RSKSevenProject 4.4.302 #38 Extreme (prebuilt). Spectrum default Performance; Performance max CPU 2,2 GHz, Gaming max CPU 2,4 GHz. Aplikasi tertanam: Via Browser, ZArchiver. GApps TIDAK termasuk \u2014 flash GApps terpisah bila perlu (varian Vanilla). Security patch 2022-10-05 (apa adanya dari source).",
+          md5: "c2bd0b77036c43fa218f373189d82ffd",
+          url: GH_ROM + "download/Nusantara-A11-20261119-release/Nusantara_v3.4-11-X00TD-19112026-UNOFFICIAL-0403.zip",
+          release: GH_ROM + "tag/Nusantara-A11-20261119-release"
+        },
         {
           name: "Nusantara A10 (EOL) (Vanilla)", cat: "rom",
           android: ["10"], androidLabel: "Android 10", variants: ["Vanilla"],
@@ -706,10 +716,10 @@
           (state.q ? " · pencarian: \u201c" + state.q + "\u201d" : "");
       }
 
-      /* Latest release files (Nusantara A10 EOL) */
+      /* Latest release files (Nusantara A11 Rawon) */
       (function () {
         var box = document.getElementById("latestFiles");
-        var files = ITEMS.filter(function (it) { return it.release === GH_ROM + "tag/Nusantara-A10-20261117-release"; });
+        var files = ITEMS.filter(function (it) { return it.release === GH_ROM + "tag/Nusantara-A11-20261119-release"; });
         files.sort(function (a, b) { return (a.clock || 0) - (b.clock || 0); });
         box.innerHTML = files.map(function (it) {
           return '<div class="latest-file"><span class="fname">' + esc(it.name) + '</span>' +
