@@ -354,7 +354,7 @@
           </a>
           <a href="#arsip" data-nav="rom">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg>
-            ROM <span class="count">9</span>
+            ROM <span class="count">10</span>
           </a>
           <a href="#arsip" data-nav="eas">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
@@ -402,8 +402,8 @@
             <h1>ROM &amp; kernel. <em>Untuk Max Pro M1.</em></h1>
             <p class="lede">Semua build RSKSevenProject untuk ASUS Zenfone Max Pro M1 (X00TD) di satu tempat — ROM lengkap, kernel 4.4 dan 4.19, plus modul pendamping. Cari, saring, lalu unduh langsung.</p>
             <div class="hero-stats">
-              <div class="stat"><b>27</b><span>file unduhan</span></div>
-              <div class="stat"><b>9</b><span>ROM lengkap</span></div>
+              <div class="stat"><b>28</b><span>file unduhan</span></div>
+              <div class="stat"><b>10</b><span>ROM lengkap</span></div>
               <div class="stat"><b>17</b><span>varian kernel</span></div>
               <div class="stat"><b>1</b><span>modul KernelSU</span></div>
             </div>
@@ -414,22 +414,22 @@
 
           <div class="section-head">
             <h2>Rilis terbaru</h2>
-            <p>21 November 2026</p>
+            <p>22 November 2026</p>
           </div>
           <section class="latest" aria-label="Rilis terbaru">
             <div class="latest-top">
               <span class="latest-badge">Latest release</span>
-              <span class="latest-date">ROM · Nusantara A12 · Android 12 · Unofficial</span>
+              <span class="latest-date">ROM · HavocOS A10 · Android 10 · Unofficial</span>
             </div>
-            <h3>Nusantara A12</h3>
-            <p class="desc">Nusantara OS Android 12 v4.0-1 (Unofficial) · Build #2, 21 Nov 2026, flash test lulus 21 Nov 2026 · Kernel bawaan 4.4.302-RSKSevenProject #12 (prebuilt OC22, exFAT) · Aplikasi tertanam: OpenCamera, ZArchiver, SimpMusic · GApps tidak termasuk (varian Vanilla — flash GApps terpisah) · Security patch 2021-12-05.</p>
+            <h3>HavocOS A10</h3>
+            <p class="desc">HavocOS Android 10 v3.12 (Unofficial) · Build #2, 22 Nov 2026, flash test lulus 22 Nov 2026 · Kernel bawaan 4.4.302-RSKSevenProject #38 Extreme (prebuilt), Spectrum default Balance, Gaming &amp; Performance max CPU 2,4 GHz · Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver · GApps tidak termasuk (varian Vanilla — flash GApps terpisah) · Security patch 2020-12-05.</p>
             <div class="latest-files" id="latestFiles"></div>
-            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/Nusantara-A12-20261121-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
+            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/HavocOS-A10-20261122-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
           </section>
 
           <div class="section-head" id="arsip">
             <h2>Arsip build</h2>
-            <p>27 build — pilih untuk mengunduh langsung.</p>
+            <p>28 build — pilih untuk mengunduh langsung.</p>
           </div>
 
           <div class="toolbar" role="search">
@@ -535,6 +535,16 @@
       var NOMOUNT_NOTE = "EAS + schedutil · KernelSU-Next v3.4.0-legacy (33314) · SuSFS v2.3.0 · NoMount mengalihkan isi file di VFS tanpa mount — kernel ini menyediakan subsistemnya, install juga metamodule NoMount dari Releases repo NoMount agar aktif.";
 
       var ITEMS = [
+        {
+          name: "HavocOS A10 (Vanilla)", cat: "rom",
+          android: ["10"], androidLabel: "Android 10", variants: ["Vanilla"],
+          date: "2026-11-22", dateLabel: "22 Nov 2026", clock: 2.4, size: "~747 MB",
+          tagline: "ROM Android 10 \u00b7 Baru \u00b7 Vanilla",
+          desc: "HavocOS Android 10 v3.12 (Unofficial). Build #2, 22 November 2026 \u2014 flash test lulus 22 November 2026. Kernel bawaan: RSKSevenProject 4.4.302 #38 Extreme (prebuilt). Spectrum default Balance; Gaming & Performance max CPU 2,4 GHz. Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver. GApps TIDAK termasuk \u2014 flash GApps terpisah bila perlu (varian Vanilla). Security patch 2020-12-05 (apa adanya dari source).",
+          md5: "994705bc52cc17a9bfdbd12fb9a844fe",
+          url: GH_ROM + "download/HavocOS-A10-20261122-release/Havoc-OS-v3.12-20261122-X00TD-Unofficial.zip",
+          release: GH_ROM + "tag/HavocOS-A10-20261122-release"
+        },
         {
           name: "Nusantara A12 (Vanilla)", cat: "rom",
           android: ["12"], androidLabel: "Android 12", variants: ["Vanilla"],
@@ -726,10 +736,10 @@
           (state.q ? " · pencarian: \u201c" + state.q + "\u201d" : "");
       }
 
-      /* Latest release files (Nusantara A12) */
+      /* Latest release files (HavocOS A10) */
       (function () {
         var box = document.getElementById("latestFiles");
-        var files = ITEMS.filter(function (it) { return it.release === GH_ROM + "tag/Nusantara-A12-20261121-release"; });
+        var files = ITEMS.filter(function (it) { return it.release === GH_ROM + "tag/HavocOS-A10-20261122-release"; });
         files.sort(function (a, b) { return (a.clock || 0) - (b.clock || 0); });
         box.innerHTML = files.map(function (it) {
           return '<div class="latest-file"><span class="fname">' + esc(it.name) + '</span>' +
