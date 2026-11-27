@@ -354,7 +354,7 @@
           </a>
           <a href="#arsip" data-nav="rom">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg>
-            ROM <span class="count">10</span>
+            ROM <span class="count">11</span>
           </a>
           <a href="#arsip" data-nav="eas">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
@@ -402,8 +402,8 @@
             <h1>ROM &amp; kernel. <em>Untuk Max Pro M1.</em></h1>
             <p class="lede">Semua build RSKSevenProject untuk ASUS Zenfone Max Pro M1 (X00TD) di satu tempat — ROM lengkap, kernel 4.4 dan 4.19, plus modul pendamping. Cari, saring, lalu unduh langsung.</p>
             <div class="hero-stats">
-              <div class="stat"><b>28</b><span>file unduhan</span></div>
-              <div class="stat"><b>10</b><span>ROM lengkap</span></div>
+              <div class="stat"><b>29</b><span>file unduhan</span></div>
+              <div class="stat"><b>11</b><span>ROM lengkap</span></div>
               <div class="stat"><b>17</b><span>varian kernel</span></div>
               <div class="stat"><b>1</b><span>modul KernelSU</span></div>
             </div>
@@ -414,22 +414,22 @@
 
           <div class="section-head">
             <h2>Rilis terbaru</h2>
-            <p>22 November 2026</p>
+            <p>27 November 2026</p>
           </div>
           <section class="latest" aria-label="Rilis terbaru">
             <div class="latest-top">
               <span class="latest-badge">Latest release</span>
-              <span class="latest-date">ROM · HavocOS A10 · Android 10 · Unofficial</span>
+              <span class="latest-date">ROM · ArrowOS A13 · Android 13 · Unofficial</span>
             </div>
-            <h3>HavocOS A10</h3>
-            <p class="desc">HavocOS Android 10 v3.12 (Unofficial) · Build #2, 22 Nov 2026, flash test lulus 22 Nov 2026 · Kernel bawaan 4.4.302-RSKSevenProject #38 Extreme (prebuilt), Spectrum default Balance, Gaming &amp; Performance max CPU 2,4 GHz · Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver · GApps tidak termasuk (varian Vanilla — flash GApps terpisah) · Security patch 2020-12-05.</p>
+            <h3>ArrowOS A13</h3>
+            <p class="desc">ArrowOS Android 13 v13.1 (Unofficial) · Build #4, 27 Nov 2026, flash test lulus 27 Nov 2026 · Kernel bawaan 4.4.302-RSKSevenProject #36 (prebuilt OC 2,2 GHz, HMP, KernelSU-Next + SuSFS, varian LV) · GPU: cap tertulis 430 MHz, aktual 370 MHz (tabel src_freq BUG demi stabilitas) · Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver · GApps tidak termasuk (varian Vanilla — flash GApps terpisah) · Security patch 2024-01-05.</p>
             <div class="latest-files" id="latestFiles"></div>
-            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/HavocOS-A10-20261122-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
+            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/ArrowOS-A13-20261127-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
           </section>
 
           <div class="section-head" id="arsip">
             <h2>Arsip build</h2>
-            <p>28 build — pilih untuk mengunduh langsung.</p>
+            <p>29 build — pilih untuk mengunduh langsung.</p>
           </div>
 
           <div class="toolbar" role="search">
@@ -535,6 +535,16 @@
       var NOMOUNT_NOTE = "EAS + schedutil · KernelSU-Next v3.4.0-legacy (33314) · SuSFS v2.3.0 · NoMount mengalihkan isi file di VFS tanpa mount — kernel ini menyediakan subsistemnya, install juga metamodule NoMount dari Releases repo NoMount agar aktif.";
 
       var ITEMS = [
+        {
+          name: "ArrowOS A13 (Vanilla)", cat: "rom",
+          android: ["13"], androidLabel: "Android 13", variants: ["Vanilla"],
+          date: "2026-11-27", dateLabel: "27 Nov 2026", clock: 2.2, size: "~872 MB",
+          tagline: "ROM Android 13 \u00b7 Baru \u00b7 Vanilla",
+          desc: "ArrowOS Android 13 v13.1 (Unofficial). Build #4, 27 November 2026 \u2014 flash test lulus 27 November 2026. Kernel bawaan: RSKSevenProject 4.4.302 #36 (prebuilt OC 2,2 GHz, HMP, KernelSU-Next + SuSFS, varian LV). GPU: cap tertulis 430 MHz, aktual 370 MHz (tabel src_freq BUG demi stabilitas). Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver. GApps TIDAK termasuk \u2014 flash GApps terpisah bila perlu (varian Vanilla). Security patch 2024-01-05 (apa adanya dari source). Perbaikan dari build #1\u2013#3: XML VR dihapus (dulu bikin bootloop di VrManagerService), cmdline androidboot.version=13 led.vibration=1.",
+          md5: "ba06bb70aa510b252c174a6a9b21b24d",
+          url: GH_ROM + "download/ArrowOS-A13-20261127-release/Arrow-v13.1-X00TD-UNOFFICIAL-20261125-VANILLA.zip",
+          release: GH_ROM + "tag/ArrowOS-A13-20261127-release"
+        },
         {
           name: "HavocOS A10 (Vanilla)", cat: "rom",
           android: ["10"], androidLabel: "Android 10", variants: ["Vanilla"],
