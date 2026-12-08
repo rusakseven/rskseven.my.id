@@ -402,8 +402,8 @@
             <h1>ROM &amp; kernel. <em>Untuk Max Pro M1.</em></h1>
             <p class="lede">Semua build RSKSevenProject untuk ASUS Zenfone Max Pro M1 (X00TD) di satu tempat — ROM lengkap, kernel 4.4 dan 4.19, plus modul pendamping. Cari, saring, lalu unduh langsung.</p>
             <div class="hero-stats">
-              <div class="stat"><b>29</b><span>file unduhan</span></div>
-              <div class="stat"><b>11</b><span>ROM lengkap</span></div>
+              <div class="stat"><b>30</b><span>file unduhan</span></div>
+              <div class="stat"><b>12</b><span>ROM lengkap</span></div>
               <div class="stat"><b>17</b><span>varian kernel</span></div>
               <div class="stat"><b>1</b><span>modul KernelSU</span></div>
             </div>
@@ -414,22 +414,22 @@
 
           <div class="section-head">
             <h2>Rilis terbaru</h2>
-            <p>27 November 2026</p>
+            <p>8 Desember 2026</p>
           </div>
           <section class="latest" aria-label="Rilis terbaru">
             <div class="latest-top">
               <span class="latest-badge">Latest release</span>
-              <span class="latest-date">ROM · ArrowOS A13 · Android 13 · Unofficial</span>
+              <span class="latest-date">ROM · ArrowOS 13.1 Ext Fork · Android 13 · Unofficial</span>
             </div>
-            <h3>ArrowOS A13</h3>
-            <p class="desc">ArrowOS Android 13 v13.1 (Unofficial) · Build #4, 27 Nov 2026, flash test lulus 27 Nov 2026 · Kernel bawaan 4.4.302-RSKSevenProject #36 (prebuilt OC 2,2 GHz, HMP, KernelSU-Next + SuSFS, varian LV) · GPU: cap tertulis 430 MHz, aktual 370 MHz (tabel src_freq BUG demi stabilitas) · Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver · GApps tidak termasuk (varian Vanilla — flash GApps terpisah) · Security patch 2024-01-05.</p>
+            <h3>ArrowOS 13.1 Ext Fork</h3>
+            <p class="desc">ArrowOS Android 13 v13.1 Ext Fork (Unofficial) · 8 Des 2026, flash test lulus 8 Des 2026 · Kernel bawaan 4.4.302-RSKSevenProject #36 (prebuilt OC 2,2 GHz, HMP, KernelSU-Next + SuSFS) · GPU: cap tertulis 430 MHz, aktual 370 MHz (tabel src_freq BUG demi stabilitas) · Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver; GameSpace + OmniJaws bawaan Ext Fork · GApps tidak termasuk (varian Vanilla — NikGapps direkomendasikan) · Security patch 2026-11-05.</p>
             <div class="latest-files" id="latestFiles"></div>
-            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/ArrowOS-A13-20261127-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
+            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/ArrowOS-Ext-A13-20261208-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
           </section>
 
           <div class="section-head" id="arsip">
             <h2>Arsip build</h2>
-            <p>29 build — pilih untuk mengunduh langsung.</p>
+            <p>30 build — pilih untuk mengunduh langsung.</p>
           </div>
 
           <div class="toolbar" role="search">
@@ -535,6 +535,16 @@
       var NOMOUNT_NOTE = "EAS + schedutil · KernelSU-Next v3.4.0-legacy (33314) · SuSFS v2.3.0 · NoMount mengalihkan isi file di VFS tanpa mount — kernel ini menyediakan subsistemnya, install juga metamodule NoMount dari Releases repo NoMount agar aktif.";
 
       var ITEMS = [
+        {
+          name: "ArrowOS 13.1 Ext Fork (Vanilla)", cat: "rom",
+          android: ["13"], androidLabel: "Android 13", variants: ["Vanilla"],
+          date: "2026-12-08", dateLabel: "8 Des 2026", clock: 2.2, size: "~930 MB",
+          tagline: "ROM Android 13 \u00b7 Baru \u00b7 Vanilla",
+          desc: "ArrowOS Android 13 v13.1 Ext Fork (Unofficial). 8 Desember 2026 \u2014 flash test lulus 8 Desember 2026. Kernel bawaan: RSKSevenProject 4.4.302 #36 (prebuilt OC 2,2 GHz, HMP, KernelSU-Next + SuSFS). GPU: cap tertulis 430 MHz, aktual 370 MHz (tabel src_freq BUG demi stabilitas). Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver; GameSpace + OmniJaws bawaan Ext Fork. GApps TIDAK termasuk \u2014 flash GApps terpisah bila perlu (varian Vanilla, NikGapps direkomendasikan). Security patch 2026-11-05 (apa adanya dari source Ext Fork). About phone lengkap. Clean flash direkomendasikan.",
+          md5: "654f8846e70795a9ea3c167936a0a4dd",
+          url: GH_ROM + "download/ArrowOS-Ext-A13-20261208-release/Arrow-v13.1_ext-X00TD-20261207-vanilla.zip",
+          release: GH_ROM + "tag/ArrowOS-Ext-A13-20261208-release"
+        },
         {
           name: "ArrowOS A13 (Vanilla)", cat: "rom",
           android: ["13"], androidLabel: "Android 13", variants: ["Vanilla"],
@@ -746,10 +756,10 @@
           (state.q ? " · pencarian: \u201c" + state.q + "\u201d" : "");
       }
 
-      /* Latest release files (HavocOS A10) */
+      /* Latest release files (ArrowOS 13.1 Ext Fork) */
       (function () {
         var box = document.getElementById("latestFiles");
-        var files = ITEMS.filter(function (it) { return it.release === GH_ROM + "tag/HavocOS-A10-20261122-release"; });
+        var files = ITEMS.filter(function (it) { return it.release === GH_ROM + "tag/ArrowOS-Ext-A13-20261208-release"; });
         files.sort(function (a, b) { return (a.clock || 0) - (b.clock || 0); });
         box.innerHTML = files.map(function (it) {
           return '<div class="latest-file"><span class="fname">' + esc(it.name) + '</span>' +
