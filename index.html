@@ -414,18 +414,17 @@
 
           <div class="section-head">
             <h2>Rilis terbaru</h2>
-            <p>10 Desember 2026</p>
+            <p>12 Desember 2026</p>
           </div>
           <section class="latest" aria-label="Rilis terbaru">
             <div class="latest-top">
               <span class="latest-badge">Latest release</span>
-              <span class="latest-badge">HOTFIX</span>
               <span class="latest-date">ROM · ArrowOS 13.1 Ext Fork · Android 13 · Unofficial</span>
             </div>
             <h3>ArrowOS 13.1 Ext Fork</h3>
-            <p class="desc">ArrowOS Android 13 v13.1 Ext Fork (Unofficial) · 10 Des 2026, flash test lulus 10 Des 2026 · HOTFIX: Night Light berfungsi dan stabil (fix jalur SurfaceFlinger/HWC + layer caching) · Kernel bawaan 4.4.302-RSKSevenProject #44 (prebuilt OC 2,2 GHz, HMP, KernelSU-Next + SuSFS) · GPU: cap tertulis 430 MHz, aktual 370 MHz (tabel src_freq BUG demi stabilitas) · Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver; GameSpace + OmniJaws bawaan Ext Fork · GApps tidak termasuk (varian Vanilla — NikGapps direkomendasikan) · Security patch 2026-11-05.</p>
+            <p class="desc">ArrowOS Android 13 v13.1 Ext Fork (Unofficial) · 12 Des 2026, flash test lulus 12 Des 2026 · Kernel bawaan Etherion-HMP 4.4.302 (prebuilt, KernelSU di kernel; kredit KenQ / KyuraProject) · Non-FBE: wajib format data bila pindah dari ROM FBE termasuk rilisan sebelumnya — backup dulu · Dolby Atmos + QS Extended/OneUI7 dari upstream · Night Light berfungsi dan stabil · GPU: cap tertulis 430 MHz, aktual 370 MHz · Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver; GameSpace + OmniJaws bawaan Ext Fork · GApps tidak termasuk (varian Vanilla — NikGapps direkomendasikan) · Security patch 2026-12-01.</p>
             <div class="latest-files" id="latestFiles"></div>
-            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/ArrowOS-Ext-A13-20261210-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
+            <p class="desc" style="margin-top:14px"><a href="https://github.com/rusakseven/rskseven-rom-x00td/releases/tag/ArrowOS-Ext-A13-20261212-release" target="_blank" rel="noopener">Lihat halaman rilis di GitHub →</a></p>
           </section>
 
           <div class="section-head" id="arsip">
@@ -538,13 +537,13 @@
       var ITEMS = [
         {
           name: "ArrowOS 13.1 Ext Fork (Vanilla)", cat: "rom",
-          android: ["13"], androidLabel: "Android 13", variants: ["Vanilla", "HOTFIX"],
-          date: "2026-12-10", dateLabel: "10 Des 2026", clock: 2.2, size: "~925 MB",
-          tagline: "ROM Android 13 \u00b7 HOTFIX \u00b7 Vanilla",
-          desc: "ArrowOS Android 13 v13.1 Ext Fork (Unofficial). 10 Desember 2026 \u2014 flash test lulus 10 Desember 2026. HOTFIX: Night Light berfungsi dan stabil (fix jalur SurfaceFlinger/HWC + layer caching). Kernel bawaan: RSKSevenProject 4.4.302 #44 (prebuilt OC 2,2 GHz, HMP, KernelSU-Next + SuSFS). GPU: cap tertulis 430 MHz, aktual 370 MHz (tabel src_freq BUG demi stabilitas). Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver; GameSpace + OmniJaws bawaan Ext Fork. GApps TIDAK termasuk \u2014 flash GApps terpisah bila perlu (varian Vanilla, NikGapps direkomendasikan). Security patch 2026-11-05 (apa adanya dari source Ext Fork). About phone lengkap. Clean flash direkomendasikan.",
-          md5: "1a37beeccf92b36ba3e928a68c4d916e",
-          url: GH_ROM + "download/ArrowOS-Ext-A13-20261210-release/Arrow-v13.1_ext-X00TD-20261209-vanilla.zip",
-          release: GH_ROM + "tag/ArrowOS-Ext-A13-20261210-release"
+          android: ["13"], androidLabel: "Android 13", variants: ["Vanilla"],
+          date: "2026-12-12", dateLabel: "12 Des 2026", clock: 2.2, size: "~941 MB",
+          tagline: "ROM Android 13 \u00b7 Baru \u00b7 Vanilla",
+          desc: "ArrowOS Android 13 v13.1 Ext Fork (Unofficial). 12 Desember 2026 \u2014 flash test lulus 12 Desember 2026. Kernel bawaan: Etherion-HMP 4.4.302 (prebuilt, KernelSU di kernel; kredit KenQ / KyuraProject). Non-FBE \u2014 /data tanpa enkripsi file-based; WAJIB format data bila pindah dari ROM FBE termasuk rilisan sebelumnya, backup dulu. Dolby Atmos (LunarisDolby) dan QS Extended/OneUI7 dari upstream; DuckDuckGo serta menu Spoof Sharpener + CertifiedKeyboxOverlay dibuang upstream. Night Light berfungsi dan stabil (fix jalur SurfaceFlinger/HWC + layer caching). GPU: cap tertulis 430 MHz, aktual 370 MHz. Aplikasi tertanam: Via Browser, SimpMusic, ZArchiver; GameSpace + OmniJaws bawaan Ext Fork. GApps TIDAK termasuk \u2014 flash GApps terpisah bila perlu (varian Vanilla, NikGapps direkomendasikan). Security patch 2026-12-01 (apa adanya dari source Ext Fork). About phone lengkap. Clean flash direkomendasikan.",
+          md5: "a9dce9915953088d93d632817c7d3fca",
+          url: GH_ROM + "download/ArrowOS-Ext-A13-20261212-release/Arrow-v13.1_ext-X00TD-20261212-vanilla.zip",
+          release: GH_ROM + "tag/ArrowOS-Ext-A13-20261212-release"
         },
         {
           name: "ArrowOS A13 (Vanilla)", cat: "rom",
@@ -760,7 +759,7 @@
       /* Latest release files (ArrowOS 13.1 Ext Fork) */
       (function () {
         var box = document.getElementById("latestFiles");
-        var files = ITEMS.filter(function (it) { return it.release === GH_ROM + "tag/ArrowOS-Ext-A13-20261210-release"; });
+        var files = ITEMS.filter(function (it) { return it.release === GH_ROM + "tag/ArrowOS-Ext-A13-20261212-release"; });
         files.sort(function (a, b) { return (a.clock || 0) - (b.clock || 0); });
         box.innerHTML = files.map(function (it) {
           return '<div class="latest-file"><span class="fname">' + esc(it.name) + '</span>' +
